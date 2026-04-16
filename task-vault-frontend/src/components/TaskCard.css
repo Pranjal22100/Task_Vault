@@ -1,0 +1,107 @@
+.task-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.task-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.task-header {
+  margin-bottom: 16px;
+}
+
+.task-badges {
+  display: flex;
+  gap: 8px;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-pending { background-color: #fef3c7; color: #92400e; }
+.status-in-progress { background-color: #dbeafe; color: #1e40af; }
+.status-completed { background-color: #d1fae5; color: #065f46; }
+.status-cancelled { background-color: #fee2e2; color: #991b1b; }
+
+.priority-low { background-color: #f1f5f9; color: #475569; }
+.priority-medium { background-color: #fef3c7; color: #92400e; }
+.priority-high { background-color: #fed7aa; color: #9a3412; }
+.priority-urgent { background-color: #fecaca; color: #991b1b; }
+
+.task-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.task-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.task-due-date {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.task-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.task-date {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.task-btn-edit {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+.task-btn-edit:hover {
+  background-color: #c7d2fe;
+}
+
+.task-btn-delete {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.task-btn-delete:hover {
+  background-color: #fecaca;
+}
